@@ -16,14 +16,6 @@ The Sovereign professional handles sensitive personal matters including private 
 | **Scribe** | 304 | Documentation | VSOF, SPC paperwork, living trusts | Pending |
 | **Consul** | 305 | Research Intel | Jurisdictional analysis, privacy tools | Pending |
 
-## Current Projects
-
-- **S&K Holdings QT**: Foreign trust structure development
-- **Gentis Futura Custos Trust**: Multi-trustee setup optimization  
-- **VSOF Documentation**: 92-page living man verification document
-- **SPC Process**: Secured Party Creditor pathway implementation
-- **UCC Filings**: Mock signing coordination with Dave Rich
-
 ## Responsibilities
 
 ### Sovereign (301) - Team Lead
@@ -40,7 +32,7 @@ The Sovereign professional handles sensitive personal matters including private 
 ### Vault (303) - Private Banking
 - Trust account management
 - Asset protection strategies
-- SKGentis DeFi banking integration
+- Banking integration
 
 ### Scribe (304) - Documentation
 - Maintain VSOF copies
